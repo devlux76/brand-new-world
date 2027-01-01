@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devlux76.github.io/brand-new-world/sitemap.xml
