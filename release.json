@@ -1,0 +1,35 @@
+{
+  "version": "1.0.1",
+  "previous": "1.0.0",
+  "summary": "A recap of the last 24 hours of new worlds and fixes.",
+  "notes": [
+    {
+      "title": "Touch controls",
+      "detail": "Improved joystick recovery after interrupted touches, device rotation and returning to the game. Move and look with independent thumbs."
+    },
+    {
+      "title": "World 42",
+      "detail": "Dig shared, persistent terrain and choose your cave-in difficulty."
+    },
+    {
+      "title": "Real places",
+      "detail": "Explore Delicate Arch (1011) and Crater Lake (1027), share digs and rock falls with friends, and enjoy the corrected Crater Lake water boundary."
+    },
+    {
+      "title": "Stoopid",
+      "detail": "Call him with a whistle and rainbow flight. Improved landing, high-ground recovery, deep-water dismount and jump height."
+    },
+    {
+      "title": "Your map",
+      "detail": "Place personal pins, keep the minimap visible when the HUD is hidden, and enjoy better landscape map spacing."
+    },
+    {
+      "title": "Island play",
+      "detail": "The zone host can reset shared terrain; edge mining limits are explained, swimming recovery is improved, and friend spectator view updates during swimming."
+    },
+    {
+      "title": "Feedback and engine",
+      "detail": "Reports submit for measured worlds and dismiss after confirmation. Updated the pinned Three.js engine fork."
+    }
+  ]
+}
